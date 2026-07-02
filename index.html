@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <meta name="description" content="">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#inicio" class="navbar__logo" data-cfg-logo></a>
+
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="#inicio" class="nav-link is-active" data-link>Inicio</a></li>
+          <li><a href="#carta" class="nav-link" data-link>Carta</a></li>
+          <li><a href="#galeria" class="nav-link" data-link>Galería</a></li>
+          <li><a href="#resenas" class="nav-link" data-link>Reseñas</a></li>
+          <li><a href="#ubicacion" class="nav-link" data-link>Ubicación</a></li>
+          <li><a href="#contacto" class="nav-link" data-link>Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="#" data-cfg-href="contact.whatsapp" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm navbar__cta">Reservar</a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu__links">
+      <li><a href="#inicio" data-link>Inicio</a></li>
+      <li><a href="#carta" data-link>Carta</a></li>
+      <li><a href="#galeria" data-link>Galería</a></li>
+      <li><a href="#resenas" data-link>Reseñas</a></li>
+      <li><a href="#ubicacion" data-link>Ubicación</a></li>
+      <li><a href="#contacto" data-link>Contacto</a></li>
+    </ul>
+    <a href="#" data-cfg-href="contact.whatsapp" target="_blank" rel="noopener noreferrer" class="btn btn--primary mobile-menu__cta" data-link>Reservar Mesa</a>
+  </div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__media" id="heroMedia">
+        <video class="hero__video" autoplay muted loop playsinline>
+          <source type="video/mp4">
+        </video>
+        <div class="hero__overlay"></div>
+        <div class="hero__vignette"></div>
+      </div>
+
+      <div class="hero__content">
+        <span class="hero__eyebrow reveal" style="transition-delay:0.05s" data-cfg="name"></span>
+        <h1 class="hero__title reveal" style="transition-delay:0.2s" data-cfg="hero.title"></h1>
+        <p class="hero__desc reveal" style="transition-delay:0.38s" data-cfg="hero.desc"></p>
+
+        <div class="hero__actions reveal" style="transition-delay:0.52s">
+          <a href="#" data-cfg-href="contact.whatsapp" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Reservar Mesa</a>
+          <a href="#carta" class="btn btn--ghost">Ver Carta</a>
+        </div>
+
+        <div class="hero__meta reveal" style="transition-delay:0.64s">
+          <div class="hero__rating">
+            <span class="hero__stars" aria-hidden="true">★★★★★</span>
+            <span class="hero__rating-value" data-cfg="hero.rating"></span>
+          </div>
+          <span class="hero__sep"></span>
+          <span data-cfg="hero.reviewCountText"></span>
+          <span class="hero__sep"></span>
+          <span data-cfg="city"></span>
+        </div>
+      </div>
+
+      <div class="hero__scroll">
+        <div class="hero__scroll-track"><div class="hero__scroll-dot"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCIA ============ -->
+    <section class="experience" id="experiencia">
+      <div class="experience__media reveal-left">
+        <img src="" alt="" loading="lazy" data-cfg-src="experience.image" data-cfg-alt="experience.imageAlt">
+      </div>
+      <div class="experience__content reveal-right">
+        <span class="section-eyebrow">La Experiencia</span>
+        <h2 class="section-title" data-cfg="experience.title"></h2>
+        <div id="cfg-experience-text"></div>
+        <div class="tag-row" id="cfg-experience-tags"></div>
+        <a href="#carta" class="link-underline">Conocer la carta</a>
+      </div>
+    </section>
+
+    <!-- ============ ESPECIALIDADES ============ -->
+    <section class="specialties" id="carta">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Carta</span>
+        <h2 class="section-title">Especialidades</h2>
+      </div>
+      <div id="cfg-menu"></div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="gallery-section" id="galeria">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Galería</span>
+        <h2 class="section-title">El lugar, el detalle.</h2>
+      </div>
+
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <!-- ============ AMBIENTE ============ -->
+    <section class="ambiance">
+      <div class="ambiance__media">
+        <img src="" alt="" loading="lazy" data-cfg-src="ambiance.image" data-cfg-alt="ambiance.imageAlt">
+        <div class="ambiance__overlay"></div>
+      </div>
+      <div class="ambiance__content">
+        <span class="section-eyebrow section-eyebrow--light reveal">Ambiente</span>
+        <h2 class="section-title section-title--light reveal" style="transition-delay:0.08s" data-cfg="ambiance.title"></h2>
+        <p class="section-text section-text--light reveal" style="transition-delay:0.16s" data-cfg="ambiance.text"></p>
+
+        <div class="stats reveal" style="transition-delay:0.26s" id="cfg-stats"></div>
+      </div>
+    </section>
+
+    <!-- ============ RESEÑAS ============ -->
+    <section class="reviews" id="resenas">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Reseñas</span>
+        <h2 class="section-title">Lo que dicen<br>nuestros huéspedes.</h2>
+      </div>
+
+      <div class="reviews__slider reveal" style="transition-delay:0.1s">
+        <div class="reviews__track" id="reviewsTrack"></div>
+
+        <div class="reviews__controls">
+          <button class="reviews__arrow" id="reviewPrev" aria-label="Reseña anterior">←</button>
+          <div class="reviews__dots" id="reviewDots"></div>
+          <button class="reviews__arrow" id="reviewNext" aria-label="Reseña siguiente">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ UBICACIÓN ============ -->
+    <section class="location" id="ubicacion">
+      <div class="location__info reveal-left">
+        <span class="section-eyebrow">Ubicación</span>
+        <h2 class="section-title" data-cfg="location.heading"></h2>
+
+        <ul class="location__list">
+          <li>
+            <span class="location__label">Dirección</span>
+            <span class="location__value" data-cfg="location.address"></span>
+          </li>
+          <li>
+            <span class="location__label">Horario</span>
+            <span class="location__value" id="cfg-location-hours"></span>
+          </li>
+          <li>
+            <span class="location__label">Teléfono</span>
+            <span class="location__value"><a href="#" data-cfg-href="contact.phoneHref" data-cfg="contact.phone"></a></span>
+          </li>
+          <li>
+            <span class="location__label">WhatsApp</span>
+            <span class="location__value"><a href="#" data-cfg-href="contact.whatsapp" target="_blank" rel="noopener noreferrer" data-cfg="contact.phone"></a></span>
+          </li>
+        </ul>
+
+        <a href="#" data-cfg-href="location.mapsDirectionsUrl" target="_blank" rel="noopener" class="btn btn--primary">Cómo llegar</a>
+      </div>
+
+      <div class="location__map reveal-right">
+        <iframe
+          src=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          data-cfg-src="location.mapEmbedUrl"
+          title="Mapa del restaurante">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="cta-final">
+      <div class="cta-final__media">
+        <img src="" alt="" loading="lazy" data-cfg-src="ctaFinal.image" data-cfg-alt="ctaFinal.imageAlt">
+        <div class="cta-final__overlay"></div>
+      </div>
+      <div class="cta-final__content">
+        <span class="section-eyebrow reveal" data-cfg="name"></span>
+        <h2 class="cta-final__title reveal" style="transition-delay:0.1s" data-cfg="ctaFinal.title"></h2>
+        <a href="#" data-cfg-href="contact.whatsapp" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg reveal" style="transition-delay:0.2s">Reservar Mesa</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contacto">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#inicio" class="footer__logo" data-cfg-logo></a>
+        <p class="footer__tagline" data-cfg="tagline"></p>
+      </div>
+
+      <div class="footer__col">
+        <h5>Dirección</h5>
+        <p data-cfg="footer.address"></p>
+      </div>
+
+      <div class="footer__col">
+        <h5>Horario</h5>
+        <p data-cfg="footer.hours"></p>
+      </div>
+
+      <div class="footer__col">
+        <h5>Síguenos</h5>
+        <div class="footer__social">
+          <a href="#" data-cfg-href="contact.instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt=""></a>
+          <a href="#" data-cfg-href="contact.facebook" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt=""></a>
+          <a href="#" data-cfg-href="contact.whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="assets/icons/whatsapp.svg" alt=""></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span data-cfg="footer.copyright"></span>
+      <span data-cfg="footer.developer"></span>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">✕</button>
+    <button class="lightbox__arrow lightbox__arrow--prev" id="lightboxPrev" aria-label="Anterior">←</button>
+    <img src="" alt="" id="lightboxImg">
+    <button class="lightbox__arrow lightbox__arrow--next" id="lightboxNext" aria-label="Siguiente">→</button>
+  </div>
+
+  <script src="config/theme.js"></script>
+  <script src="config/social.js"></script>
+  <script src="config/contact.js"></script>
+  <script src="config/menu.js"></script>
+  <script src="config/gallery.js"></script>
+  <script src="config/reviews.js"></script>
+  <script src="config/restaurant.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
